@@ -1,0 +1,30 @@
+# Local copy of production (Directus + Postgres). Needs a working Docker.
+# Without Docker, use `npm run local` instead.
+services:
+  database:
+    image: postgis/postgis:17-3.5-alpine
+    environment:
+      POSTGRES_USER: directus
+      POSTGRES_PASSWORD: directus-local-only
+      POSTGRES_DB: directus
+    volumes: ["database:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "directus"]
+      interval: 5s
+      retries: 10
+  directus:
+    build: .
+    ports: ["8055:8055"]
+    env_file: .env.local
+    environment:
+      DB_CLIENT: pg
+      DB_CONNECTION_STRING: postgres://directus:directus-local-only@database:5432/directus
+      STORAGE_LOCATIONS: local
+      STORAGE_LOCAL_DRIVER: local
+      STORAGE_LOCAL_ROOT: /directus/uploads
+    volumes: ["uploads:/directus/uploads"]
+    depends_on:
+      database: { condition: service_healthy }
+volumes:
+  database:
+  uploads:

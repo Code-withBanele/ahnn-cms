@@ -1,0 +1,329 @@
+{
+  "authors": [
+    {
+      "slug": "zola-pinda",
+      "name": "Zola Pinda",
+      "role_title": "Founder & Chairman",
+      "show_in_team": true,
+      "sort": 1,
+      "bio": "Zola Pinda is the founder of AHNN and a journalist, public-affairs writer, and institutional communicator whose work has been rooted in public-interest journalism, democratic accountability, and African intellectual history.\n\nUnder his leadership, AHNN brings together heritage, analysis, research, and contemporary reporting in service of a stronger public culture across Africa."
+    },
+    {
+      "slug": "banele-mjayezi",
+      "name": "Banele Mjayezi",
+      "role_title": "Founder & Digital Strategist",
+      "show_in_team": true,
+      "sort": 2,
+      "bio": "Banele Mjayezi is a co-founder of AHNN and a digital media practitioner focused on building credible, contemporary platforms for African public discourse.\n\nHis work brings together editorial integrity, digital storytelling, and accessible publishing systems that help important African histories and ideas reach wider audiences.\n\nBanele is a software developer and digital builder with a growing focus on frontend technology, web design, and the relationship between creativity and technology. As the technical lead and developer behind African Inheritence News Network Platform, he turns editorial vision into a digital experience — from frontend architecture and interface to the way readers discover and interact with stories."
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "status": "published",
+      "layout": "feature",
+      "title": "African Heritage News Network",
+      "eyebrow": "About AHNN",
+      "tagline": "Stories that move a continent.",
+      "lead": "African Heritage News Network is an African media, history, heritage, ideas, and public-interest platform designed to connect journalism with memory, scholarship, and contemporary affairs.",
+      "content": {
+        "time": 0,
+        "version": "2.31.2",
+        "blocks": [
+          {
+            "id": "b0",
+            "type": "paragraph",
+            "data": {
+              "text": "We are building a publication that understands Africa not as a single story, but as many histories, communities, and futures. Our work is grounded in people, places, history, and perspectives that deserve serious attention and sustained public debate."
+            }
+          },
+          {
+            "id": "b1",
+            "type": "paragraph",
+            "data": {
+              "text": "AHNN is intended to serve as a credible institution for public understanding—bringing together reporting, research, heritage, analysis, and intellectual reflection in ways that strengthen democratic culture and public life."
+            }
+          }
+        ]
+      },
+      "show_team": true,
+      "team_intro": "AHNN was founded to make African public life more visible, more accountable, and more intelligible.",
+      "seo_title": "About"
+    },
+    {
+      "slug": "privacy",
+      "status": "published",
+      "layout": "standard",
+      "title": "Privacy Policy",
+      "eyebrow": "Legal",
+      "tagline": "Last updated: September 2025",
+      "content": {
+        "time": 0,
+        "version": "2.31.2",
+        "blocks": [
+          {
+            "id": "b0",
+            "type": "header",
+            "data": {
+              "text": "Information We Collect",
+              "level": 2
+            }
+          },
+          {
+            "id": "b1",
+            "type": "paragraph",
+            "data": {
+              "text": "We collect only the information necessary to provide our service. This includes technical data automatically generated when you access our website (such as IP address, browser type, pages visited, and time of access) and, where you choose to provide it, contact information submitted through our feedback form."
+            }
+          },
+          {
+            "id": "b2",
+            "type": "header",
+            "data": {
+              "text": "How We Use Information",
+              "level": 2
+            }
+          },
+          {
+            "id": "b3",
+            "type": "paragraph",
+            "data": {
+              "text": "Technical data is used to maintain and improve the performance and security of the website. Contact information submitted through feedback forms is used solely to respond to your communication. We do not sell, rent, or share your personal information with third parties for marketing purposes."
+            }
+          },
+          {
+            "id": "b4",
+            "type": "header",
+            "data": {
+              "text": "Cookies",
+              "level": 2
+            }
+          },
+          {
+            "id": "b5",
+            "type": "paragraph",
+            "data": {
+              "text": "This website uses minimal cookies necessary for basic functionality. We do not use advertising cookies or tracking cookies from third parties. You may disable cookies in your browser settings, though this may affect some functionality."
+            }
+          },
+          {
+            "id": "b6",
+            "type": "header",
+            "data": {
+              "text": "Data Retention",
+              "level": 2
+            }
+          },
+          {
+            "id": "b7",
+            "type": "paragraph",
+            "data": {
+              "text": "Technical log data is retained for a maximum of 90 days. Contact information submitted through feedback forms is retained only for as long as necessary to respond to your communication, and is then deleted."
+            }
+          },
+          {
+            "id": "b8",
+            "type": "header",
+            "data": {
+              "text": "Third-Party Services",
+              "level": 2
+            }
+          },
+          {
+            "id": "b9",
+            "type": "paragraph",
+            "data": {
+              "text": "This website may use third-party services for content delivery and performance (such as image hosting). These services have their own privacy policies. We do not embed advertising networks, social media tracking pixels, or analytics services that share your data with third parties."
+            }
+          },
+          {
+            "id": "b10",
+            "type": "header",
+            "data": {
+              "text": "Your Rights",
+              "level": 2
+            }
+          },
+          {
+            "id": "b11",
+            "type": "paragraph",
+            "data": {
+              "text": "You have the right to request access to the personal information we hold about you, to request its correction or deletion, and to object to its processing. To exercise these rights, please contact us through the feedback form."
+            }
+          },
+          {
+            "id": "b12",
+            "type": "header",
+            "data": {
+              "text": "Changes to This Policy",
+              "level": 2
+            }
+          },
+          {
+            "id": "b13",
+            "type": "paragraph",
+            "data": {
+              "text": "We may update this policy from time to time. Material changes will be reflected in the 'Last updated' date above. Continued use of the website following any changes constitutes acceptance of the updated policy."
+            }
+          },
+          {
+            "id": "b14",
+            "type": "header",
+            "data": {
+              "text": "Contact",
+              "level": 2
+            }
+          },
+          {
+            "id": "b15",
+            "type": "paragraph",
+            "data": {
+              "text": "Questions about this policy may be submitted through our feedback form."
+            }
+          }
+        ]
+      },
+      "show_team": false
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/articles/a-young-man-listens",
+      "to": "/articles/a-young-man-listens-trilogy"
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "url": "/",
+      "location": "header",
+      "enabled": true
+    },
+    {
+      "label": "Articles",
+      "url": "/articles",
+      "location": "header",
+      "enabled": true
+    },
+    {
+      "label": "Categories",
+      "url": "/categories",
+      "location": "header",
+      "enabled": true
+    },
+    {
+      "label": "About",
+      "url": "/about",
+      "location": "header",
+      "enabled": true
+    },
+    {
+      "label": "Home",
+      "url": "/",
+      "location": "footer",
+      "enabled": true
+    },
+    {
+      "label": "Articles",
+      "url": "/articles",
+      "location": "footer",
+      "enabled": true
+    },
+    {
+      "label": "Categories",
+      "url": "/categories",
+      "location": "footer",
+      "enabled": true
+    },
+    {
+      "label": "About",
+      "url": "/about",
+      "location": "footer",
+      "enabled": true
+    },
+    {
+      "label": "Search",
+      "url": "/search",
+      "location": "footer",
+      "enabled": true
+    },
+    {
+      "label": "The Manona Trilogy",
+      "url": "/manona-trilogy",
+      "location": "footer",
+      "enabled": true
+    },
+    {
+      "label": "Privacy Policy",
+      "url": "/privacy",
+      "location": "legal",
+      "enabled": true
+    },
+    {
+      "label": "Feedback",
+      "url": "/feedback",
+      "location": "legal",
+      "enabled": true
+    },
+    {
+      "label": "Sitemap",
+      "url": "/sitemap",
+      "location": "legal",
+      "enabled": true
+    }
+  ],
+  "themes": [
+    {
+      "name": "Broadsheet",
+      "heading_font": "Newsreader",
+      "body_font": "Inter",
+      "story_font": "Newsreader",
+      "light_background": "#FFFFFF",
+      "light_surface": "#F7F6F3",
+      "light_text": "#121212",
+      "light_muted": "#595959",
+      "light_border": "#DEDEDB",
+      "light_accent": "#A5431C",
+      "light_inverse": "#121212",
+      "dark_background": "#121212",
+      "dark_surface": "#1D1D1C",
+      "dark_text": "#F3F2EF",
+      "dark_muted": "#B3B1AC",
+      "dark_border": "#3A3937",
+      "dark_accent": "#E58255",
+      "dark_inverse": "#000000"
+    },
+    {
+      "name": "Heritage (original)"
+    },
+    {
+      "name": "Archive",
+      "heading_font": "Playfair Display",
+      "body_font": "Source Sans 3",
+      "light_background": "#F6F7F5",
+      "light_surface": "#E9ECE8",
+      "light_text": "#16201C",
+      "light_muted": "#55625C",
+      "light_border": "#D3D9D4",
+      "light_accent": "#1F6B4F",
+      "light_inverse": "#12241D",
+      "dark_background": "#101714",
+      "dark_surface": "#1B2521",
+      "dark_text": "#F1F5F2",
+      "dark_muted": "#AFBDB6",
+      "dark_border": "#36443E",
+      "dark_accent": "#4FAF87",
+      "dark_inverse": "#0A100D"
+    }
+  ],
+  "settings": {
+    "site_name": "African Heritage News Network",
+    "short_name": "AHNN",
+    "description": "African Heritage & News Network documents the stories, memories, histories, and ideas that constitute African heritage — past, present, and still unfolding.",
+    "search_indexing": false,
+    "social_links": []
+  },
+  "homepage": {
+    "hero_type": "latest"
+  }
+}
